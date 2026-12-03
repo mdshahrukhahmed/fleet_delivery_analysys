@@ -1,0 +1,2 @@
+# Databricks pipeline configuration files
+*.dbpipeline.json
